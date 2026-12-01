@@ -568,8 +568,10 @@ _prefix [multitree](https://en.wikipedia.org/wiki/Multitree)_.
 
 ```{figure} ./_static/kb-example-graph.png
 :name: fig-1
-Fig. 1: Example of a prefix multitree. Filled nodes have at least one key
-binding as detailed on the legend in the top left corner.
+Fig. 1: Example of a prefix multitree.
+
+Filled nodes have at least one key binding, as detailed on the legend in the
+top left corner.
 ```
 
 This effectively breaks the key sequences of the key bindings into their
