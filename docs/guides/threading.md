@@ -251,8 +251,9 @@ yielding generator, but add a button that aborts the worker when clicked:
 ```{code-block} python
 :emphasize-lines: 20,30
 import time
-import numpy as np
 import napari
+import numpy as np
+
 from napari.qt.threading import thread_worker
 from qtpy.QtWidgets import QPushButton
 
