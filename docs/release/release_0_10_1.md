@@ -1,7 +1,7 @@
 # napari 0.10.1
-⚠️ *Note: these release notes are still in draft while 0.10.1rc2 is in prerelease testing.* ⚠️
+⚠️ *Note: these release notes are still in draft while 0.10.1rc3 is in prerelease testing.* ⚠️
 
-*Mon, Nov 23, 2026*
+*Thu, Dec 03, 2026*
 
 We're happy to announce the release of napari 0.10.1!
 napari is a fast, interactive, multi-dimensional image viewer for Python.
@@ -55,13 +55,17 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [perf] Use numpy for thumbnails, to avoid scipy import and duplicate code ([#9858](https://github.com/napari/napari/pull/9858))
 - Postpone welcome widget refresh while it is not visible ([#9869](https://github.com/napari/napari/pull/9869))
 - Skip the canvas cleanup when closing the viewer ([#9870](https://github.com/napari/napari/pull/9870))
+- [perf] Labels: Use layer.data.dtype instead of materializing lazy arrays in get_dtype ([#9912](https://github.com/napari/napari/pull/9912))
+- [perf] Eliminate extra current_step event on Dims step change ([#9947](https://github.com/napari/napari/pull/9947))
 
 ## Bug Fixes
 
 - TYP: add type hints in `_testsupport.py` ([#9237](https://github.com/napari/napari/pull/9237))
+- TYP: add type hints in `transforms.py` ([#9539](https://github.com/napari/napari/pull/9539))
 - Add native value search in EnumSchemaWidgets to ensure boolean type compatibility ([#9591](https://github.com/napari/napari/pull/9591))
 - Add layers from Future results on the main thread ([#9686](https://github.com/napari/napari/pull/9686))
 - Fix saving multiscale layers with the built-in writer ([#9693](https://github.com/napari/napari/pull/9693))
+- Fix alternating point colors when face_color is set on an empty layer ([#9709](https://github.com/napari/napari/pull/9709))
 - Allow private classes to generate private `_add_*` methods ([#9766](https://github.com/napari/napari/pull/9766))
 - Include point border in Points hover and selection hit-testing ([#9790](https://github.com/napari/napari/pull/9790))
 - Fix overlay draws during new viewboxes from new layers ([#9799](https://github.com/napari/napari/pull/9799))
@@ -70,6 +74,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Fix disconnecting old transform in TransformChain.__setitem__ ([#9835](https://github.com/napari/napari/pull/9835))
 - fix `imshow` to not set `ndisplay` and `order` if not passed explicitly ([#9850](https://github.com/napari/napari/pull/9850))
 - Fix warning notifications without arguments ([#9884](https://github.com/napari/napari/pull/9884))
+- Fix nested slice deletion in `NestableEventedList` ([#9933](https://github.com/napari/napari/pull/9933))
 - Fix menu item chevron overlap ([#9934](https://github.com/napari/napari/pull/9934))
 - Fix closing notifications by using keyword-only ([#9935](https://github.com/napari/napari/pull/9935))
 
@@ -93,6 +98,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Use livingobjects.ebi.ac.uk for IDR zarr sample in open_images ([docs#1229](https://github.com/napari/docs/pull/1229))
 - Last release notes update for 0.10.1 (rc1) ([docs#1230](https://github.com/napari/docs/pull/1230))
 - v0.10.1rc2 release notes ([docs#1231](https://github.com/napari/docs/pull/1231))
+- Add Caroline Malin-Mayor to the core team ([docs#1234](https://github.com/napari/docs/pull/1234))
 - TYP: add type hints in `_evented_list.py` ([#9241](https://github.com/napari/napari/pull/9241))
 - docs: update moved tutorial links in two examples ([#9810](https://github.com/napari/napari/pull/9810))
 - Add Parameters section to `compute_nice_ticks docstring` ([#9842](https://github.com/napari/napari/pull/9842))
@@ -110,6 +116,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - update circle ci redirector version ([docs#1218](https://github.com/napari/docs/pull/1218))
 - [pre-commit.ci] pre-commit autoupdate ([docs#1222](https://github.com/napari/docs/pull/1222))
 - Silence sphinx-design==0.8.0 warning ([docs#1223](https://github.com/napari/docs/pull/1223))
+- [pre-commit.ci] pre-commit autoupdate ([docs#1232](https://github.com/napari/docs/pull/1232))
 - Add CITATION.cff validation and re-order authors (with pre-commit) ([#9155](https://github.com/napari/napari/pull/9155))
 - TYP: add type hints in `_vispy/canvas.py` and `base.py` ([#9202](https://github.com/napari/napari/pull/9202))
 - fix(typing): annotate `napari/utils/key_bindings.py` ([#9253](https://github.com/napari/napari/pull/9253))
@@ -117,8 +124,10 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Update tox configuration to simplify testing against other packages ([#9555](https://github.com/napari/napari/pull/9555))
 - TYP: add type hints in `qt_scrollbar.py` ([#9654](https://github.com/napari/napari/pull/9654))
 - TYP: add type hints in `qt_highlight_preview.py` ([#9657](https://github.com/napari/napari/pull/9657))
+- TYP: add type hints in `viewer.py` ([#9677](https://github.com/napari/napari/pull/9677))
 - TYP: add type hints in `view_layers.py` ([#9679](https://github.com/napari/napari/pull/9679))
 - Add timeout to --pre tests ([#9711](https://github.com/napari/napari/pull/9711))
+- TYP: add type hints in `migrations.py` ([#9714](https://github.com/napari/napari/pull/9714))
 - TYP: add type hints in `geometry.py` and `_typed.py` ([#9716](https://github.com/napari/napari/pull/9716))
 - Update bug report template to contain more recent version of `napari --info` ([#9721](https://github.com/napari/napari/pull/9721))
 - chore: remove superseded code ([#9769](https://github.com/napari/napari/pull/9769))
@@ -147,7 +156,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Fix missing f-prefix in git diff error message of `check_updated_packages` ([#9899](https://github.com/napari/napari/pull/9899))
 - Use PySide6-Essentials instead of the PySide6 metapackage ([#9905](https://github.com/napari/napari/pull/9905))
 - [pre-commit.ci] pre-commit autoupdate ([#9909](https://github.com/napari/napari/pull/9909))
-- [perf] Labels: Use layer.data.dtype instead of materializing lazy arrays in get_dtype ([#9912](https://github.com/napari/napari/pull/9912))
+- Fix zizmor alerts that do not conflict with actionlint ([#9919](https://github.com/napari/napari/pull/9919))
 - Remove unused unit registry accessor ([#9920](https://github.com/napari/napari/pull/9920))
 - Configure uv to enforce numpy from wheel on python 3.14 ([#9922](https://github.com/napari/napari/pull/9922))
 - Pin tox using constraints ([#9929](https://github.com/napari/napari/pull/9929))
@@ -156,14 +165,24 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Fix type issue from merge ([#9938](https://github.com/napari/napari/pull/9938))
 - Fix flaky crosshair screenshot test ([#9941](https://github.com/napari/napari/pull/9941))
 - Update dependency constraints and fix pyrefly 1.5 errors ([#9942](https://github.com/napari/napari/pull/9942))
+- Pin pre-commit hooks by hash instead of revision ([#9948](https://github.com/napari/napari/pull/9948))
+- [pre-commit.ci] pre-commit autoupdate ([#9956](https://github.com/napari/napari/pull/9956))
+- Replace actionlint with jactionlint ([#9960](https://github.com/napari/napari/pull/9960))
+- Improve amip tests ([#9963](https://github.com/napari/napari/pull/9963))
+- Mnt/Fix: pin minimum uv so that lock can solve ([#9965](https://github.com/napari/napari/pull/9965))
+- Add a python 3.11 PySide6 job, block `PySide6==6.12.0` for it ([#9974](https://github.com/napari/napari/pull/9974))
+- Update `babel`, `coverage`, `dask`, `hypothesis`, `lxml`, `platformdirs`, `pyqt6-qt6`, `tensorstore`, `tifffile`, `virtualenv` ([#9975](https://github.com/napari/napari/pull/9975))
+- Move Caroline Malin-Mayor to the core team section of CITATION.cff ([#9983](https://github.com/napari/napari/pull/9983))
+- ci(dependabot): bump the actions group with 4 updates ([#9984](https://github.com/napari/napari/pull/9984))
 
 
-## 20 authors added to this release (alphabetical)
+## 22 authors added to this release (alphabetical)
 
 (+) denotes first-time contributors 🥳
 
 - [Aman kumar](https://github.com/napari/napari/commits?author=ghostiee-11) - @ghostiee-11
 - [Aniket](https://github.com/napari/napari/commits?author=Aniketsy) - @Aniketsy
+- [Brian Northan](https://github.com/napari/napari/commits?author=bnorthan) - @bnorthan +
 - [Carlos Mario Rodriguez Reza](https://github.com/napari/napari/commits?author=carlosmariorr) - @carlosmariorr
 - [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) - @ClementCaporal
 - [Felipe Cybis Pereira](https://github.com/napari/napari/commits?author=FelipeCybis) - @FelipeCybis
@@ -182,6 +201,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [Shriraj Jadhav](https://github.com/napari/napari/commits?author=Shriraj1901) - @Shriraj1901 +
 - [Sparsh Vikas](https://github.com/napari/napari/commits?author=TheCreeperrr) - @TheCreeperrr +
 - [Tim Monko](https://github.com/napari/napari/commits?author=TimMonko) ([docs](https://github.com/napari/docs/commits?author=TimMonko))  - @TimMonko
+- [ymka](https://github.com/napari/napari/commits?author=i-ymka) - @i-ymka
 
 ## 14 reviewers added to this release (alphabetical)
 
