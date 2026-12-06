@@ -88,8 +88,7 @@ process.
 > necessary ones are listed before beginning the release process.
 
 The `make_release.yml` workflow publishes to PyPI through trusted publishing in
-the `pypi` environment. It does not use a PyPI API token. Do not store a PyPI
-API token as a repository secret.
+the `pypi` environment.
 
 ### Determining the version
 
