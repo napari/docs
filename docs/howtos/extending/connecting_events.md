@@ -54,8 +54,8 @@ napari.run()
 ### Keybindings for layers
 
 Layers can have keybindings too. A layer keybinding only fires while that layer
-is the active (selected) layer, and the layer, not the viewer, is passed to the
-callback.
+is the active layer (the only one selected), and the layer, not the viewer, is
+passed to the callback.
 
 To bind a key for every layer of one type, call `bind_key` on the layer class.
 Here, pressing `h` toggles the opacity of whichever image layer is selected:
