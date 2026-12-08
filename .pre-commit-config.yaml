@@ -33,7 +33,7 @@ repos:
       types_or: [ python, pyi ]
 
 - repo: https://github.com/rvben/rumdl-pre-commit
-  rev: v0.3.10
+  rev: v0.3.11
   hooks:
     # additional_dependencies puts ruff on PATH for the code-block tools enabled in
     # .rumdl.toml. Keep this pin in step with the ruff-pre-commit rev above.
