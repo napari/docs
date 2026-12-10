@@ -77,6 +77,9 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Fix nested slice deletion in `NestableEventedList` ([#9933](https://github.com/napari/napari/pull/9933))
 - Fix menu item chevron overlap ([#9934](https://github.com/napari/napari/pull/9934))
 - Fix closing notifications by using keyword-only ([#9935](https://github.com/napari/napari/pull/9935))
+- Fix shapes mesh corruption when rotate/flip change vertex count ([#9946](https://github.com/napari/napari/pull/9946))
+- create `get_add_method_name` helper for `create_add_method` and `test_view_layer` tests ([#9981](https://github.com/napari/napari/pull/9981))
+- Center layer controls on labels that wrap ([#9989](https://github.com/napari/napari/pull/9989))
 
 ## Documentation
 
@@ -99,6 +102,9 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Last release notes update for 0.10.1 (rc1) ([docs#1230](https://github.com/napari/docs/pull/1230))
 - v0.10.1rc2 release notes ([docs#1231](https://github.com/napari/docs/pull/1231))
 - Add Caroline Malin-Mayor to the core team ([docs#1234](https://github.com/napari/docs/pull/1234))
+- fix numpy import to flow control in threading guide ([docs#1236](https://github.com/napari/docs/pull/1236))
+- Download data from our mirror for open_images.md ([docs#1241](https://github.com/napari/docs/pull/1241))
+- [pre-commit.ci] pre-commit autoupdate ([docs#1242](https://github.com/napari/docs/pull/1242))
 - TYP: add type hints in `_evented_list.py` ([#9241](https://github.com/napari/napari/pull/9241))
 - docs: update moved tutorial links in two examples ([#9810](https://github.com/napari/napari/pull/9810))
 - Add Parameters section to `compute_nice_ticks docstring` ([#9842](https://github.com/napari/napari/pull/9842))
@@ -117,6 +123,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [pre-commit.ci] pre-commit autoupdate ([docs#1222](https://github.com/napari/docs/pull/1222))
 - Silence sphinx-design==0.8.0 warning ([docs#1223](https://github.com/napari/docs/pull/1223))
 - [pre-commit.ci] pre-commit autoupdate ([docs#1232](https://github.com/napari/docs/pull/1232))
+- ci(dependabot): bump napari/napari/.github/workflows/edit_pr_description.yml from 0.9.2 to 0.10.0 in the github-actions group ([docs#1233](https://github.com/napari/docs/pull/1233))
 - Add CITATION.cff validation and re-order authors (with pre-commit) ([#9155](https://github.com/napari/napari/pull/9155))
 - TYP: add type hints in `_vispy/canvas.py` and `base.py` ([#9202](https://github.com/napari/napari/pull/9202))
 - fix(typing): annotate `napari/utils/key_bindings.py` ([#9253](https://github.com/napari/napari/pull/9253))
@@ -166,14 +173,17 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Fix flaky crosshair screenshot test ([#9941](https://github.com/napari/napari/pull/9941))
 - Update dependency constraints and fix pyrefly 1.5 errors ([#9942](https://github.com/napari/napari/pull/9942))
 - Pin pre-commit hooks by hash instead of revision ([#9948](https://github.com/napari/napari/pull/9948))
+- Move updating of pre-commit hooks to dependabot ([#9949](https://github.com/napari/napari/pull/9949))
 - [pre-commit.ci] pre-commit autoupdate ([#9956](https://github.com/napari/napari/pull/9956))
 - Replace actionlint with jactionlint ([#9960](https://github.com/napari/napari/pull/9960))
 - Improve amip tests ([#9963](https://github.com/napari/napari/pull/9963))
 - Mnt/Fix: pin minimum uv so that lock can solve ([#9965](https://github.com/napari/napari/pull/9965))
-- Add a python 3.11 PySide6 job, block `PySide6==6.12.0` for it ([#9974](https://github.com/napari/napari/pull/9974))
 - Update `babel`, `coverage`, `dask`, `hypothesis`, `lxml`, `platformdirs`, `pyqt6-qt6`, `tensorstore`, `tifffile`, `virtualenv` ([#9975](https://github.com/napari/napari/pull/9975))
 - Move Caroline Malin-Mayor to the core team section of CITATION.cff ([#9983](https://github.com/napari/napari/pull/9983))
 - ci(dependabot): bump the actions group with 4 updates ([#9984](https://github.com/napari/napari/pull/9984))
+- Exclude Qt 6.11.3 and 6.12.0 to prevent broken sliders ([#9985](https://github.com/napari/napari/pull/9985))
+- Update `hypothesis`, `pandas`, `pydantic-settings`, `virtualenv`, `xarray` ([#9993](https://github.com/napari/napari/pull/9993))
+- [pre-commit.ci] pre-commit autoupdate ([#10004](https://github.com/napari/napari/pull/10004))
 
 
 ## 22 authors added to this release (alphabetical)
@@ -184,7 +194,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [Aniket](https://github.com/napari/napari/commits?author=Aniketsy) - @Aniketsy
 - [Brian Northan](https://github.com/napari/napari/commits?author=bnorthan) - @bnorthan +
 - [Carlos Mario Rodriguez Reza](https://github.com/napari/napari/commits?author=carlosmariorr) - @carlosmariorr
-- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) - @ClementCaporal
+- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) ([docs](https://github.com/napari/docs/commits?author=ClementCaporal))  - @ClementCaporal
 - [Felipe Cybis Pereira](https://github.com/napari/napari/commits?author=FelipeCybis) - @FelipeCybis
 - [Grzegorz Bokota](https://github.com/napari/napari/commits?author=Czaki) ([docs](https://github.com/napari/docs/commits?author=Czaki))  - @Czaki
 - [Ilgın ](https://github.com/napari/docs/commits?author=zelihaguven) - @zelihaguven +
@@ -210,7 +220,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [Aman kumar](https://github.com/napari/napari/commits?author=ghostiee-11) - @ghostiee-11
 - [Aniket](https://github.com/napari/napari/commits?author=Aniketsy) - @Aniketsy
 - [Carlos Mario Rodriguez Reza](https://github.com/napari/napari/commits?author=carlosmariorr) - @carlosmariorr
-- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) - @ClementCaporal
+- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) ([docs](https://github.com/napari/docs/commits?author=ClementCaporal))  - @ClementCaporal
 - [Grzegorz Bokota](https://github.com/napari/napari/commits?author=Czaki) ([docs](https://github.com/napari/docs/commits?author=Czaki))  - @Czaki
 - [Ilgın ](https://github.com/napari/docs/commits?author=zelihaguven) - @zelihaguven +
 - [Jacopo Abramo](https://github.com/napari/napari/commits?author=jacopoabramo) - @jacopoabramo
