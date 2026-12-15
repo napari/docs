@@ -110,6 +110,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - v0.10.1rc2 release notes ([docs#1231](https://github.com/napari/docs/pull/1231))
 - Add Caroline Malin-Mayor to the core team ([docs#1234](https://github.com/napari/docs/pull/1234))
 - fix numpy import to flow control in threading guide ([docs#1236](https://github.com/napari/docs/pull/1236))
+- release notes v0.10.1rc3 ([docs#1237](https://github.com/napari/docs/pull/1237))
 - Download data from our mirror for open_images.md ([docs#1241](https://github.com/napari/docs/pull/1241))
 - [pre-commit.ci] pre-commit autoupdate ([docs#1242](https://github.com/napari/docs/pull/1242))
 - TYP: add type hints in `_evented_list.py` ([#9241](https://github.com/napari/napari/pull/9241))
