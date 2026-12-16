@@ -57,9 +57,10 @@ intention, to avoid wasting maintainer time with long, sloppy
 writing. We strongly encourage a clear and concise communication style.
 
 Our reviewers may close pull requests or issues which are not concise or
-understandable. Our reviewers may also close pull requests if the contributor shows signs of PR flooding (i.e. opening up pull
-request in many unrelated repos in a short period of time). Our reviewers may
-also close pull requests with long AI-generated text.
+understandable. Our reviewers may also close pull requests if the contributor
+shows signs of PR flooding (i.e. opening up pull request in many unrelated
+repos in a short period of time). Our reviewers may also close pull requests
+with long AI-generated text.
 
 Here are some concrete guidelines for your communication workflows.
 
