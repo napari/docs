@@ -74,6 +74,7 @@ subtrees:
       - file: release/index
         subtrees:
         - entries:
+          - file: release/release_0_10_1
           - file: release/release_0_10_0
           - file: release/release_0_9_2
           - file: release/release_0_9_1
@@ -217,6 +218,9 @@ subtrees:
           - file: developers/contributing/dev_install
           - file: developers/contributing/testing
           - file: developers/contributing/typing
+            subtrees:
+            - entries:
+              - file: developers/contributing/typing_patterns
           - file: developers/contributing/performance/index
             subtrees:
             - entries:
