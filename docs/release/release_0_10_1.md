@@ -137,6 +137,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [pre-commit.ci] pre-commit autoupdate ([docs#1232](https://github.com/napari/docs/pull/1232))
 - ci(dependabot): bump napari/napari/.github/workflows/edit_pr_description.yml from 0.9.2 to 0.10.0 in the github-actions group ([docs#1233](https://github.com/napari/docs/pull/1233))
 - [pre-commit.ci] pre-commit autoupdate ([docs#1243](https://github.com/napari/docs/pull/1243))
+- Replace ply file with self-hosted utah teapot ([docs#1248](https://github.com/napari/docs/pull/1248))
 - Add CITATION.cff validation and re-order authors (with pre-commit) ([#9155](https://github.com/napari/napari/pull/9155))
 - TYP: add type hints in `_layer_delegate.py` ([#9157](https://github.com/napari/napari/pull/9157))
 - TYP: add type hints in `_vispy/canvas.py` and `base.py` ([#9202](https://github.com/napari/napari/pull/9202))
