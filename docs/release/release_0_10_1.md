@@ -1,5 +1,5 @@
 # napari 0.10.1
-⚠️ *Note: these release notes are still in draft while 0.10.1rc3 is in prerelease testing.* ⚠️
+⚠️ *Note: these release notes are still in draft while 0.10.1rc4 is in prerelease testing.* ⚠️
 
 *Thu, Dec 03, 2026*
 
@@ -99,6 +99,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - docs: update links that redirect to a canonical page ([docs#1210](https://github.com/napari/docs/pull/1210))
 - Super  speed up the UI diagram prep ([docs#1212](https://github.com/napari/docs/pull/1212))
 - perf: add napari pull and issue links to linkcheck_ignore ([docs#1214](https://github.com/napari/docs/pull/1214))
+- Remove stray PR line from 0.10 release notes ([docs#1216](https://github.com/napari/docs/pull/1216))
 - docs: add section anchors and https to five links ([docs#1217](https://github.com/napari/docs/pull/1217))
 - add draft release notes for 0.10.1 ([docs#1221](https://github.com/napari/docs/pull/1221))
 - Fix example highlight styling on the homepage ([docs#1224](https://github.com/napari/docs/pull/1224))
@@ -194,6 +195,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - MAINT, DX: Add triage bot to autoclose PRs ([#9961](https://github.com/napari/napari/pull/9961))
 - Improve amip tests ([#9963](https://github.com/napari/napari/pull/9963))
 - Mnt/Fix: pin minimum uv so that lock can solve ([#9965](https://github.com/napari/napari/pull/9965))
+- Skip heavy CI for text-only and examples-only PRs ([#9972](https://github.com/napari/napari/pull/9972))
 - Update `babel`, `coverage`, `dask`, `hypothesis`, `lxml`, `platformdirs`, `pyqt6-qt6`, `tensorstore`, `tifffile`, `virtualenv` ([#9975](https://github.com/napari/napari/pull/9975))
 - Move Caroline Malin-Mayor to the core team section of CITATION.cff ([#9983](https://github.com/napari/napari/pull/9983))
 - ci(dependabot): bump the actions group with 4 updates ([#9984](https://github.com/napari/napari/pull/9984))
@@ -204,7 +206,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Block `docstring_parser==1.0.0a1` and clean denylist file  ([#10035](https://github.com/napari/napari/pull/10035))
 
 
-## 25 authors added to this release (alphabetical)
+## 26 authors added to this release (alphabetical)
 
 (+) denotes first-time contributors 🥳
 
@@ -218,6 +220,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [Ilgın ](https://github.com/napari/docs/commits?author=zelihaguven) - @zelihaguven +
 - [Jacopo Abramo](https://github.com/napari/napari/commits?author=jacopoabramo) - @jacopoabramo
 - [Jaesung Park](https://github.com/napari/napari/commits?author=jaesungkr) - @jaesungkr +
+- [Juan Nunez-Iglesias](https://github.com/napari/docs/commits?author=jni) - @jni
 - [KallineB](https://github.com/napari/napari/commits?author=KallineB) - @KallineB +
 - [lettyz3](https://github.com/napari/napari/commits?author=lettyz3) - @lettyz3
 - [Lorenzo Gaifas](https://github.com/napari/napari/commits?author=brisvag) ([docs](https://github.com/napari/docs/commits?author=brisvag))  - @brisvag
