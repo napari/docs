@@ -116,6 +116,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - release notes v0.10.1rc3 ([docs#1237](https://github.com/napari/docs/pull/1237))
 - Download data from our mirror for open_images.md ([docs#1241](https://github.com/napari/docs/pull/1241))
 - [pre-commit.ci] pre-commit autoupdate ([docs#1242](https://github.com/napari/docs/pull/1242))
+- v0.10.1rc4 release notes ([docs#1247](https://github.com/napari/docs/pull/1247))
 - TYP: add type hints in `_evented_list.py` ([#9241](https://github.com/napari/napari/pull/9241))
 - docs: update moved tutorial links in two examples ([#9810](https://github.com/napari/napari/pull/9810))
 - Add Parameters section to `compute_nice_ticks docstring` ([#9842](https://github.com/napari/napari/pull/9842))
