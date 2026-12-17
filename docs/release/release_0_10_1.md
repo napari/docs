@@ -18,6 +18,8 @@ napari follows [EffVer (Intended Effort Versioning)](https://effver.org/); this 
 
 This is a maintenance-focused release: it has few new features, but contains a ton of performance and maintenance work that will enhance both working _with_ napari and _on_ napari! And of course, tons of bug fixes :)
 
+Note that due to an issue with out apple signing certificate, this release won't have a MacOS bundle; it should be back on the next release around January 2027. Sorry about that!
+
 ### CI speedups and improvements
 
 Our automated testing and deploying machinery (CI) has accumulated slowness and technical debt over the years. During this release cycle, we tackled several of these issues (chief among them ([#9870](https://github.com/napari/napari/pull/9870))) and cut test time on our pull request by up to half!
