@@ -87,12 +87,8 @@ process.
 > determines which non-Python files are included. Make sure to check that all
 > necessary ones are listed before beginning the release process.
 
-The `napari/napari` repository must have a PyPI API token as a GitHub secret.
-This likely has been done already, but if it has not, follow
-[this guide](https://docs.pypi.org/your-account/managing-your-account/#api-tokens-for-authentication)
-to gain a token and
-[this guide](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
-to add it as a secret.
+The `make_release.yml` workflow publishes to PyPI through trusted publishing in
+the `pypi` environment.
 
 ### Determining the version
 
