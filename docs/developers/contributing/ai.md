@@ -54,38 +54,28 @@ without review.
 
 As noted above, napari's contributors are expected to communicate with
 intention, to avoid wasting maintainer time with long, sloppy
-writing. We strongly prefer clear and concise communication about
-points that actually require discussion over long AI-generated
-comments.
+writing. We strongly encourage a clear and concise communication style.
 
-If you use an LLM to write a message for you, it remains **your
-responsibility** to read through the whole thing and make sure that it
-makes sense to you and represents your ideas concisely. A good rule
-of thumb is that if you can't make yourself carefully read some LLM
-output that you generated, nobody else will want to read it either.
+Our reviewers may close pull requests or issues which are not concise or
+understandable. Our reviewers may also close pull requests if the contributor
+shows signs of PR flooding (i.e. opening up pull request in many unrelated
+repos in a short period of time). Our reviewers may also close pull requests
+with long AI-generated text.
 
-Here are some concrete guidelines for using LLMs as part of your communication
-workflows.
+Here are some concrete guidelines for your communication workflows.
 
-1. When writing a pull request description,
-   **do not include anything that's obvious** from looking at your changes
-   directly (e.g., files changed, functions updated, etc.). Instead, focus on
-   the _why_ behind your changes. Don't ask an LLM to generate a PR description
-   on your behalf based on your code changes, as it will simply regurgitate the
-   information that's already there.
-2. Similarly, when responding to a pull request comment,
-   **explain _your_ reasoning**. Don't prompt an LLM to re-describe what can
-   already be seen from the code.
-3. Verify that **everything you write is accurate**, whether or not an LLM
-   generated any part of it. napari's maintainers will be unable to review your
-   contributions if you misrepresent your work (e.g., misdescribing your code
-   changes, their effect, or your testing process).
-4. Complete all parts of the **PR description template**. Don't simply
-   overwrite the template with LLM output.
+1. Do not use an LLM to write a message for you. Instead of prompting the LLM
+   to write a message about 'this change', just write about 'this change'.
+2. Similarly, when responding to a pull request comment, use your own words.
+   Don’t prompt an LLM to respond to pull request comments.
+3. Verify that **everything you write is accurate**. napari's maintainers will
+   be unable to review your contributions if you misrepresent your work (e.g.,
+   misdescribing your code changes, their effect, or your testing process).
+4. Complete all parts of the **PR description template**.
 5. **Clarity and succinctness** are much more important than perfect grammar,
    so you shouldn't feel obliged to pass your writing through an LLM. If you do
-   ask an LLM to clean up your writing style, be sure it does _not_ make it
-   longer in the process. Demand succinctness in your prompt.
+   ask an LLM to check grammar and spelling, be sure it does _not_ change your
+   words in the process. Ask the LLM to be a spell checker and reviewer only.
 6. Quoting an LLM answer is usually less helpful than linking to
    **relevant primary sources**, like source code or reference
    documentation. If you do need to quote an LLM
