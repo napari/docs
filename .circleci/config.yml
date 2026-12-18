@@ -72,9 +72,10 @@ jobs:
           command: |
             . .venv/bin/activate
             cd docs
-            # The docker executor has 2 vCPUs, but `-j auto` can see the host's
-            # cores and start one gallery worker per core.
-            xvfb-run --auto-servernum make << parameters.make_target >> PARALLEL_OPTS="-j 2"
+            # The job gets 4 CPUs and 8 GB (resource class large), but `-j auto`
+            # sees the host's cores (36), and the gallery would start one napari
+            # worker per core.
+            xvfb-run --auto-servernum make << parameters.make_target >> PARALLEL_OPTS="-j 4"
           environment:
             UV_CONSTRAINT: ../napari/resources/constraints/constraints_py3.12_docs.txt
       - store_artifacts:
