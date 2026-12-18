@@ -657,6 +657,9 @@ sphinx_gallery_conf = {
     'reset_modules': (reset_napari,),
     'reference_url': {'napari': None},
     'within_subsection_order': ExampleTitleSortKey,
+    # Run examples in worker processes, as many as Sphinx's -j (see PARALLEL_OPTS in
+    # the Makefile). Without -j, or with -j 1, examples run serially.
+    'parallel': True,
 }
 
 # -- Calendar ---------------------------------------------------------------
