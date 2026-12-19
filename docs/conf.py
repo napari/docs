@@ -409,6 +409,16 @@ def reset_napari(gallery_conf, fname):
 
     settings = get_settings()
     settings.appearance.theme = 'dark'
+    # Give every example's window the same size. napari saves the window size
+    # when a viewer closes and restores it for the next one, so otherwise the
+    # screenshot size depends on which examples ran before in the same process:
+    # on main the screenshots shrink from stereo_viewer_widget on, and with
+    # parallel=True they depend on how examples are spread over the workers.
+    # 1018x728 is the size most screenshots of the html build already had.
+    settings.application.first_time = False  # else the first viewer uses its size hint
+    settings.application.window_size = (1018, 728)
+    settings.application.window_maximized = False
+    settings.application.window_fullscreen = False
 
     # Disabling `QApplication.exec` means example scripts can call `exec`
     # (scripts work when run normally) without blocking example execution by
@@ -657,6 +667,9 @@ sphinx_gallery_conf = {
     'reset_modules': (reset_napari,),
     'reference_url': {'napari': None},
     'within_subsection_order': ExampleTitleSortKey,
+    # Run examples in worker processes, as many as Sphinx's -j (see PARALLEL_OPTS in
+    # the Makefile). Without -j, or with -j 1, examples run serially.
+    'parallel': True,
 }
 
 # -- Calendar ---------------------------------------------------------------
@@ -840,6 +853,36 @@ def qt_docstrings(app, what, name, obj, options, lines):
 # -- Docs build setup ------------------------------------------------------
 
 
+def gallery_parallel_only_when_executing(app):
+    """Run the gallery serially when examples are not executed.
+
+    sphinx-gallery uses its loky worker pool even with ``plot_gallery=0``,
+    where it only writes .rst files. With ``-j auto`` that is one worker
+    per core seen (36 on CircleCI) for no gain.
+    Runs after sphinx-gallery has resolved ``plot_gallery`` (priority 10)
+    and before it generates the gallery (priority 500).
+    """
+    gallery_conf = app.config.sphinx_gallery_conf
+    if not gallery_conf['plot_gallery']:
+        gallery_conf['parallel'] = False
+
+
+def stop_gallery_workers(app):
+    """Stop the gallery's worker processes once the gallery is generated.
+
+    joblib keeps idle loky workers alive for 300 s. Each holds a napari
+    viewer and example data, and Sphinx then starts its own reading
+    processes, so free that memory now.
+    """
+    if not app.config.sphinx_gallery_conf['parallel']:
+        return
+    from joblib.externals.loky import reusable_executor
+
+    executor = getattr(reusable_executor, '_executor', None)
+    if executor is not None:
+        executor.shutdown(wait=True)
+
+
 def setup(app):
     """Set up docs build.
 
@@ -856,6 +899,8 @@ def setup(app):
     app.connect('source-read', augment_gallery_example)
     app.connect('linkcheck-process-uri', rewrite_github_anchor)
     app.connect('autodoc-process-docstring', qt_docstrings)
+    app.connect('builder-inited', gallery_parallel_only_when_executing, priority=20)
+    app.connect('builder-inited', stop_gallery_workers, priority=600)
 
     logger = logging.getLogger('sphinx')
     warning_handler, *_ = [
