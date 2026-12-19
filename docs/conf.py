@@ -409,6 +409,16 @@ def reset_napari(gallery_conf, fname):
 
     settings = get_settings()
     settings.appearance.theme = 'dark'
+    # Give every example's window the same size. napari saves the window size
+    # when a viewer closes and restores it for the next one, so otherwise the
+    # screenshot size depends on which examples ran before in the same process:
+    # on main the screenshots shrink from stereo_viewer_widget on, and with
+    # parallel=True they depend on how examples are spread over the workers.
+    # 1018x728 is the size most screenshots of the html build already had.
+    settings.application.first_time = False  # else the first viewer uses its size hint
+    settings.application.window_size = (1018, 728)
+    settings.application.window_maximized = False
+    settings.application.window_fullscreen = False
 
     # Disabling `QApplication.exec` means example scripts can call `exec`
     # (scripts work when run normally) without blocking example execution by
