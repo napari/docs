@@ -779,7 +779,7 @@ make html-live SPHINXOPTS="-j4"
 Note: using `-j4` will parallelize the build over 4 cores and can result in
 crashes.
 
-````
+ ````
 
 ````{admonition} Headless GUI builds
 :class: tip
