@@ -13,4 +13,4 @@ permissions:
 jobs:
   remove_comment:
     name: Remove html comments.
-    uses: napari/napari/.github/workflows/edit_pr_description.yml@b304b99dd04a78009c074bcc4980956b2f6f9af3 # v0.10.0
+    uses: napari/napari/.github/workflows/edit_pr_description.yml@4e2f6710922d750d18037164c8847a156af9603a # v0.10.1
